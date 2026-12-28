@@ -16,7 +16,7 @@ project, and nothing here implies sponsorship, endorsement or official status.
   IPY & AWAK. All rights reserved.`, declared in the "About this fork" section
   of `LICENSE`, and **not** covered by the MIT license.
 - This fork's source repository is **private**. The public face is
-  [`ShansMorrette/ipy-awak-releases`](https://github.com/ShansMorrette/ipy-awak-releases),
+  [`IPY-AWAK/ipy-awak-releases`](https://github.com/IPY-AWAK/ipy-awak-releases),
   which publishes the releases and the files the licenses ask for: `LICENSE`,
   this `NOTICE.md` and `THIRD-PARTY-NOTICES.md`.
 - Upstream authorship is recorded in `CREDITS.md` (generated from the git
@@ -83,6 +83,6 @@ The source repository of this fork is private and its modifications are closed
 (all rights reserved); the upstream code stays under the MIT license above.
 Releases, installers, the in-app updater and the `SHA256SUMS` file for this
 fork are published from the public
-[`ShansMorrette/ipy-awak-releases`](https://github.com/ShansMorrette/ipy-awak-releases)
+[`IPY-AWAK/ipy-awak-releases`](https://github.com/IPY-AWAK/ipy-awak-releases)
 repository — never from the upstream one — together with `LICENSE`, this
 `NOTICE.md` and `THIRD-PARTY-NOTICES.md`.
